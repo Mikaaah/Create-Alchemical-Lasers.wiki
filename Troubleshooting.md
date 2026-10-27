@@ -4,4 +4,4 @@ Check matching client/server versions, horizontal shaft power, minimum RPM, the 
 
 Report your Minecraft, loader, Create and mod versions with a reproducible example and relevant logs.
 
-[Wiki home](Home)
+[Documentation home](Home)
