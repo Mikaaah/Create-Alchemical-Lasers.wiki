@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/DRseyOn.png" alt="Create: Alchemical Lasers logo" width="96">
+<img src="https://i.imgur.com/DRseyOn.png" alt="Project logo" width="96">
 
 **Create: Alchemical Lasers**
 
