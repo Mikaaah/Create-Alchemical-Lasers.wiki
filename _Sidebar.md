@@ -6,5 +6,6 @@
 - [Getting started](Getting-Started)
 - [Processing and lenses](Processing-and-Lenses)
 - [KubeJS and assemblies](KubeJS-and-Assemblies)
+- [Configuration](Configuration)
 - [Troubleshooting](Troubleshooting)
 - [Changelog](Changelog)
